@@ -7,8 +7,6 @@ Aperçu :
 
 <img width="717,4" height="459" alt="Sans titre" src="https://github.com/user-attachments/assets/9f6a1817-01b2-4828-bcea-fe419af70d50" />
 
-<img width="717" height="459" alt="Python_ASCII" src="Python_ASCII.png" />
-
 ## Lancer
 
 ```
