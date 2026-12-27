@@ -1,4 +1,4 @@
-# Jaguar au galop
+# Jaguar au galop en ASCI
 
 Un jaguar qui court, dessiné uniquement avec des caractères ASCII.
 Il s'élance au ralenti, puis galope à pleine vitesse et soulève des étincelles d'or à chaque foulée.
